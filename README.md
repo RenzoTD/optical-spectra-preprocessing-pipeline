@@ -53,6 +53,6 @@ The pipeline ingests and homogenizes multi-instrument spectra across four ALMA A
 
 ### Setup
 ```bash
-git clone [https://github.com/](https://github.com/)<TU-USUARIO>/optical-spectra-preprocessing-pipeline.git
+git clone [https://github.com/RenzoTD/optical-spectra-preprocessing-pipeline.git](https://github.com/RenzoTD/optical-spectra-preprocessing-pipeline.git)
 cd optical-spectra-preprocessing-pipeline
 pip install -r requirements.txt
